@@ -1,6 +1,7 @@
 //Array con el listado de canciones a mostrar en el reprodutor
 const canciones = [
 	"Solo A Ti",
+	"No Pude Seguirte",
 	"Cerrando El Tiempo",
 	"Manifiesto",
 	"Caminos Separados",
@@ -20,6 +21,7 @@ const canciones = [
 	"Te Recuerdo Con Amor",
 	"Perdóname Cariño",
 	"Que Valga La Pena",
+	"El Camino Elegido",
 ]
 
   var indiceActual = new Array(1);
