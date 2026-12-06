@@ -1,17 +1,15 @@
 //Array con el listado de canciones a mostrar en el reprodutor
 const canciones = [
 	"Solo A Ti",
-	"No Pude Seguirte",
-	"Cerrando El Tiempo",
+	"El Primer Amor",
 	"Manifiesto",
+	"Cerrando El Tiempo",
 	"Caminos Separados",
 	"Volvimos A Encontrarnos",
 	"Destinados A No Ser",
 	"Niña De Mis Besos",
 	"Amor Inolvidable",
-	"No Sé",
 	"Maravillosa Y Lejana",
-	"Desde Dentro",
 	"Nunca He Tenido",
 	"Como Poder Olvidarte",
 	"Paz Al Partir",
@@ -21,6 +19,8 @@ const canciones = [
 	"Te Recuerdo Con Amor",
 	"Perdóname Cariño",
 	"Que Valga La Pena",
+	"No Pude Seguirte",
+	"Recuerdo Idealizado",
 	"El Camino Elegido",
 ]
 
